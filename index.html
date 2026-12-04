@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jasdeep Singh – Student &amp; Web Developer</title>
+<meta name="description" content="Portfolio of Jasdeep Singh, a student and web developer.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <strong>Jasdeep Singh</strong>
+    <nav aria-label="Main">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Education</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>Calm, thoughtful websites that feel good to use.</h1>
+      <p>Hi, I’m Jasdeep Singh, a student and web developer based in Ludhiana, India. I’m learning by building real projects, from campus tools to simple, fast websites.</p>
+      <a class="btn primary" href="#projects">See my work</a>
+      <a class="btn ghost" href="#contact">Say hello</a>
+    </div>
+
+    <section id="about" class="reveal">
+      <h2>About me</h2>
+      <div class="card">
+        <p>I’m a student who enjoys turning ideas into working products. I started with HTML and CSS, then moved into JavaScript and backend development with Node.js and PostgreSQL. I’m always learning, and I care about clean code and pages that work well on every device.</p>
+        <p>Away from the screen, I like reading, cricket and trying out new tools.</p>
+        <ul class="skills" aria-label="Skills">
+          <li>HTML &amp; CSS</li><li>JavaScript</li><li>Node.js</li><li>Express</li><li>PostgreSQL</li><li>Git &amp; GitHub</li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="projects" class="reveal">
+      <h2>Projects</h2>
+      <div class="projects">
+        <article class="card project">
+          <h3>MGT Portal</h3>
+          <p>A campus event management portal with role-based access, event registration, attendee tracking and QR code tickets.</p>
+          <div class="tags">Node.js, Express, EJS, PostgreSQL</div>
+          <a href="https://github.com/jassgahir5-lang/MGTportall">View on GitHub</a>
+        </article>
+      </div>
+    </section>
+
+    <section id="experience" class="reveal">
+      <h2>Education &amp; learning</h2>
+      <div class="card">
+        <ul class="timeline">
+          <li><b>Student</b><span>Present</span></li>
+          <li><b>Built MGT Portal, a campus event management app</b><span>Node.js, Express, EJS, PostgreSQL</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h2>Contact</h2>
+      <div class="card">
+        <p>Have a project or an opportunity in mind? I’d love to hear from you.</p>
+        <p>
+          <a href="mailto:jassgahir5@gmail.com">jassgahir5@gmail.com</a><br>
+          <a href="https://github.com/jassgahir5-lang">GitHub</a> ·
+          <a href="https://instagram.com/jasdeepfrr">Instagram</a>
+        </p>
+      </div>
+    </section>
+  </main>
+
+  <footer>© <span id="y">2026</span> Jasdeep Singh</footer>
+</div>
+<script>
+document.getElementById("y").textContent=new Date().getFullYear();
+(function(){
+  var els=document.querySelectorAll(".reveal");
+  if(!("IntersectionObserver" in window)){els.forEach(function(e){e.classList.add("in")});return;}
+  var io=new IntersectionObserver(function(entries){
+    entries.forEach(function(en){if(en.isIntersecting){en.target.classList.add("in");io.unobserve(en.target);}});
+  },{threshold:.12});
+  els.forEach(function(e){io.observe(e)});
+})();
+</script>
+</body>
+</html>
